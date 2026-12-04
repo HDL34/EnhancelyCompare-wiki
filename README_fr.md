@@ -489,7 +489,7 @@ Exemple:
     - Augmentation du nombre de requêtes pour couvrir 20 comparaisons rapprochées avec une marge de sécurité : seuil fixé à 150 sur une période de 10 minutes.
 * Augmentation de la limite de requêtes pour l'API de traduction dans le fichier translate.js.
     - Mise à jour de la limite de requêtes pour autoriser 80 requêtes par adresse IP et par période afin de couvrir 20 comparaisons rapprochées avec une marge de sécurité sur une période de 10 minutes.
-* Si vous dépassez la limite, la traduction auto des autres champs titres cessera de fonctionner pendant 10 minutes avec cette erreur console :
+* Si vous dépassez la limite, la traduction auto des autres champs titres cessera de fonctionner pendant 10 minutes avec cette erreur console:
 
 <img src="https://github.com/user-attachments/assets/becacf19-103c-4b01-ad3c-74bbc7290bfc" alt="image" style="max-width: 100%; height: auto;">
 
