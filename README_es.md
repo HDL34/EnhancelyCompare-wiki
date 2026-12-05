@@ -694,3 +694,7 @@ Ejemplo:
 
 **02/12/2026**
 * Actualizar los enlaces y estilos de «hitwebcounter» en `index.html`.
+
+**05/12/2026**
+* Se añadió el posicionamiento del botón de restablecimiento en los controles flotantes.
+    - Se añadió una regla CSS para el posicionamiento del botón de restablecimiento.
