@@ -700,3 +700,7 @@ Esempio:
 
 **02/12/2026**
 * Aggiornare i link e gli stili di «hitwebcounter» in `index.html`.
+
+**05/12/2026**
+* Aggiunto il posizionamento del pulsante di reimpostazione nei controlli mobili.
+    - Aggiunta una regola CSS per il posizionamento del pulsante di reimpostazione.
