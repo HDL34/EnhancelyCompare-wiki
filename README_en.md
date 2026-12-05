@@ -696,3 +696,7 @@ Example:
 
 **02/12/2026**
 * Update hitwebcounter links and styles in `index.html`.
+
+**05/12/2026**
+* Add positioning for reset button in floating controls.
+    - Added CSS rule for reset button positioning.
