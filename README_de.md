@@ -704,3 +704,7 @@ Beispiel:
 
 **02/12/2026**
 * Links und Stile für „hitwebcounter“ in `index.html` aktualisieren.
+
+**05/12/2026**
+* Positionierung für die Zurücksetzen-Schaltfläche in den schwebenden Steuerelementen hinzugefügt.
+    - CSS-Regel für die Positionierung der Zurücksetzen-Schaltfläche hinzugefügt.
