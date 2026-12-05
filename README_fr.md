@@ -698,3 +698,7 @@ Exemple:
 
 **02/12/2026**
 * Mise à jour des liens et des styles de « hitwebcounter » dans index.html.
+
+**05/12/2026**
+* Ajout du positionnement du bouton de réinitialisation dans les contrôles flottants.
+    - Ajout d'une règle CSS pour le positionnement du bouton de réinitialisation.
