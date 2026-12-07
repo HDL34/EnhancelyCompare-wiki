@@ -702,3 +702,7 @@ Exemple:
 **05/12/2026**
 * Ajout du positionnement du bouton de réinitialisation dans les contrôles flottants.
     - Ajout d'une règle CSS pour le positionnement du bouton de réinitialisation.
+
+**07/12/2026**
+* Ajout de la propriété « copie » à l'historique et aux traductions.
+    - Ajout de la mention (copie) lorsqu'une carte de l'historique est copiée.
