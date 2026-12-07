@@ -700,3 +700,7 @@ Example:
 **05/12/2026**
 * Add positioning for reset button in floating controls.
     - Added CSS rule for reset button positioning.
+
+**07/12/2026**
+* Add 'copied' property to history and translations.
+    - Addition of the label (copy) when a card from the history is copied.
