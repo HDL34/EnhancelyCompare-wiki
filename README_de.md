@@ -708,3 +708,7 @@ Beispiel:
 **05/12/2026**
 * Positionierung für die Zurücksetzen-Schaltfläche in den schwebenden Steuerelementen hinzugefügt.
     - CSS-Regel für die Positionierung der Zurücksetzen-Schaltfläche hinzugefügt.
+
+**07/12/2026**
+* Eigenschaft „copied“ zum Verlauf und zu den Übersetzungen hinzugefügt.
+    - Hinzufügen der Kennzeichnung (Kopie), wenn eine Karte aus dem Verlauf kopiert wird.
