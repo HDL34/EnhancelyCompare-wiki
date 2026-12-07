@@ -698,3 +698,7 @@ Ejemplo:
 **05/12/2026**
 * Se añadió el posicionamiento del botón de restablecimiento en los controles flotantes.
     - Se añadió una regla CSS para el posicionamiento del botón de restablecimiento.
+
+**07/12/2026**
+* Se añadió la propiedad «copied» al historial y a las traducciones.
+    - Adición de la etiqueta (copia) cuando se copia una tarjeta del historial.
