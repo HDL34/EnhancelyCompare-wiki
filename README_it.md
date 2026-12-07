@@ -704,3 +704,7 @@ Esempio:
 **05/12/2026**
 * Aggiunto il posizionamento del pulsante di reimpostazione nei controlli mobili.
     - Aggiunta una regola CSS per il posizionamento del pulsante di reimpostazione.
+
+**07/12/2026**
+* Aggiunta la proprietà «copied» alla cronologia e alle traduzioni.
+    - Aggiunta dell'etichetta (copia) quando una scheda della cronologia viene copiata.
