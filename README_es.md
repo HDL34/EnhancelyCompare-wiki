@@ -702,3 +702,6 @@ Ejemplo:
 **07/12/2026**
 * Se añadió la propiedad «copied» al historial y a las traducciones.
     - Adición de la etiqueta (copia) cuando se copia una tarjeta del historial.
+
+**08/12/2026**
+* Corregida la mención «(modificada)» en las tarjetas del historial que no se mostraba en tiempo real durante la edición de una comparación.
