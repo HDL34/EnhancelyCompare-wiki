@@ -708,3 +708,6 @@ Esempio:
 **07/12/2026**
 * Aggiunta la proprietà «copied» alla cronologia e alle traduzioni.
     - Aggiunta dell'etichetta (copia) quando una scheda della cronologia viene copiata.
+
+**08/12/2026**
+* Risolto il problema della dicitura «(modificata)» sulle schede della cronologia che non veniva visualizzata in tempo reale durante la modifica di un confronto.
