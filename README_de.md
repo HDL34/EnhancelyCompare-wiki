@@ -712,3 +712,6 @@ Beispiel:
 **07/12/2026**
 * Eigenschaft „copied“ zum Verlauf und zu den Übersetzungen hinzugefügt.
     - Hinzufügen der Kennzeichnung (Kopie), wenn eine Karte aus dem Verlauf kopiert wird.
+
+**08.12.2026**
+* Fehler behoben, bei dem der Hinweis „(geändert)“ auf Verlaufskarten während der Bearbeitung eines Vergleichs nicht in Echtzeit angezeigt wurde.
