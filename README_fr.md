@@ -706,3 +706,6 @@ Exemple:
 **07/12/2026**
 * Ajout de la propriété « copie » à l'historique et aux traductions.
     - Ajout de la mention (copie) lorsqu'une carte de l'historique est copiée.
+
+**08/12/2026**
+* Correction de la mention (modifiée) sur les cartes d'historique qui ne s'affichait pas en temps réel durant une édition d'une comparaison.
