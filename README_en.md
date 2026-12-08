@@ -704,3 +704,6 @@ Example:
 **07/12/2026**
 * Add 'copied' property to history and translations.
     - Addition of the label (copy) when a card from the history is copied.
+
+**08/12/2026**
+* Fixed the "(modified)" label on history cards not displaying in real time while editing a comparison.
