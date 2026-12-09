@@ -707,3 +707,6 @@ Example:
 
 **08/12/2026**
 * Fixed the "(modified)" label on history cards not displaying in real time while editing a comparison.
+
+**09/12/2026**
+* Refactor thumbnail generation with error handling.
