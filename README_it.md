@@ -711,3 +711,6 @@ Esempio:
 
 **08/12/2026**
 * Risolto il problema della dicitura «(modificata)» sulle schede della cronologia che non veniva visualizzata in tempo reale durante la modifica di un confronto.
+
+**09/12/2026**
+* Refactoring della generazione delle miniature con gestione degli errori.
