@@ -705,3 +705,6 @@ Ejemplo:
 
 **08/12/2026**
 * Corregida la mención «(modificada)» en las tarjetas del historial que no se mostraba en tiempo real durante la edición de una comparación.
+
+**09/12/2026**
+* Refactorización de la generación de miniaturas con manejo de errores.
