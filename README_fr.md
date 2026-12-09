@@ -709,3 +709,6 @@ Exemple:
 
 **08/12/2026**
 * Correction de la mention (modifiée) sur les cartes d'historique qui ne s'affichait pas en temps réel durant une édition d'une comparaison.
+
+**09/12/2026**
+* Refactorisation de la génération des miniatures avec gestion des erreurs.
