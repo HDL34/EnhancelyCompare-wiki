@@ -715,3 +715,6 @@ Beispiel:
 
 **08.12.2026**
 * Fehler behoben, bei dem der Hinweis „(geändert)“ auf Verlaufskarten während der Bearbeitung eines Vergleichs nicht in Echtzeit angezeigt wurde.
+
+**09/12/2026**
+* Miniaturbildgenerierung mit Fehlerbehandlung überarbeitet.
