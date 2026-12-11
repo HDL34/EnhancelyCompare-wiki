@@ -710,3 +710,6 @@ Example:
 
 **09/12/2026**
 * Refactor thumbnail generation with error handling.
+
+**11/12/2026**
+* Refactor `saveComparison` to use `_pendingSave`.
