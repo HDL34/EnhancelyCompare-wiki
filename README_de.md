@@ -718,3 +718,6 @@ Beispiel:
 
 **09/12/2026**
 * Miniaturbildgenerierung mit Fehlerbehandlung überarbeitet.
+
+**11.12.2026**
+* `saveComparison` überarbeitet, um `_pendingSave` zu verwenden.
