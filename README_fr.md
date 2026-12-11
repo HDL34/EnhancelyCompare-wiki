@@ -712,3 +712,6 @@ Exemple:
 
 **09/12/2026**
 * Refactorisation de la génération des miniatures avec gestion des erreurs.
+
+**11/12/2026**
+* Refactorisation de `saveComparison` pour utiliser `_pendingSave`.
