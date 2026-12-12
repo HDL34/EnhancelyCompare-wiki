@@ -721,3 +721,6 @@ Beispiel:
 
 **11.12.2026**
 * `saveComparison` überarbeitet, um `_pendingSave` zu verwenden.
+
+**12.12.2026**
+* Fehlerbehandlung für CORS in `index.html` überarbeitet.
