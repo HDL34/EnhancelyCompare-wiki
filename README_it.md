@@ -717,3 +717,6 @@ Esempio:
 
 **11/12/2026**
 * Refactoring di `saveComparison` per utilizzare `_pendingSave`.
+
+**12/12/2026**
+* Refactoring della gestione degli errori CORS in `index.html`.
