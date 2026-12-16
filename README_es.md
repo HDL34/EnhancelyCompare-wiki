@@ -714,3 +714,7 @@ Ejemplo:
 
 **12/12/2026**
 * Refactorización del manejo de errores de CORS en `index.html`.
+
+**16/12/2026**
+* Se añadieron atributos `rel` a las etiquetas de anclaje por seguridad.
+    - Se actualizaron las etiquetas de anclaje para incluir `rel='noopener noreferrer'` por seguridad.
