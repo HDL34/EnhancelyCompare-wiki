@@ -720,3 +720,7 @@ Esempio:
 
 **12/12/2026**
 * Refactoring della gestione degli errori CORS in `index.html`.
+
+**16/12/2026**
+* Aggiunti gli attributi `rel` ai tag di ancoraggio per motivi di sicurezza.
+    - Aggiornati i tag di ancoraggio per includere `rel='noopener noreferrer'` per motivi di sicurezza.
