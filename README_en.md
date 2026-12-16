@@ -716,3 +716,7 @@ Example:
 
 **12/12/2026**
 * Refactor error handling for CORS in `index.html`.
+
+**16/12/2026**
+* Add rel attributes to anchor tags for security.
+    - Updated anchor tags to include rel='noopener noreferrer' for security.
