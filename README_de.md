@@ -719,8 +719,12 @@ Beispiel:
 **09/12/2026**
 * Miniaturbildgenerierung mit Fehlerbehandlung überarbeitet.
 
-**11.12.2026**
+**11/12/2026**
 * `saveComparison` überarbeitet, um `_pendingSave` zu verwenden.
 
-**12.12.2026**
+**12/12/2026**
 * Fehlerbehandlung für CORS in `index.html` überarbeitet.
+
+**16/12/2026**
+* `rel`-Attribute für Anchor-Tags aus Sicherheitsgründen hinzugefügt.
+    - Anchor-Tags aktualisiert, um `rel='noopener noreferrer'` aus Sicherheitsgründen einzuschließen.
