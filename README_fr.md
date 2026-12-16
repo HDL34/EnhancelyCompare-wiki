@@ -718,3 +718,7 @@ Exemple:
 
 **12/12/2026**
 * Refactorisation de la gestion des erreurs CORS dans `index.html`.
+
+**16/12/2026**
+* Ajout des attributs `rel` aux balises d'ancrage pour la sécurité.
+    - Mise à jour des balises d'ancrage pour inclure `rel='noopener noreferrer'` à des fins de sécurité.
