@@ -718,3 +718,7 @@ Ejemplo:
 **16/12/2026**
 * Se añadieron atributos `rel` a las etiquetas de anclaje por seguridad.
     - Se actualizaron las etiquetas de anclaje para incluir `rel='noopener noreferrer'` por seguridad.
+
+**16/12/2026**
+* Refuerzo de la seguridad de EnhancelyCompare.
+    - Corrección de varias vulnerabilidades de seguridad. Gravedad: 2 altas, 4 medias y 3 bajas.
