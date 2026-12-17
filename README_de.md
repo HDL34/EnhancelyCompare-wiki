@@ -729,6 +729,10 @@ Beispiel:
 * `rel`-Attribute für Anchor-Tags aus Sicherheitsgründen hinzugefügt.
     - Anchor-Tags aktualisiert, um `rel='noopener noreferrer'` aus Sicherheitsgründen einzuschließen.
 
-**16.12.2026**
+**16/12/2026**
 * Sicherheitsstärkung von EnhancelyCompare.
     - Behebung mehrerer Sicherheitslücken. Schweregrad: 2 hoch, 4 mittel und 3 niedrig.
+
+**17/12/2026**
+* Funktion `noCors` zur Behandlung von CORS-Problemen hinzugefügt.
+* `'goopics.net'` zum Array `NOCORS_HOSTS` hinzugefügt.
