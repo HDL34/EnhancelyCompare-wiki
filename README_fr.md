@@ -726,3 +726,7 @@ Exemple:
 **16/12/2026**
 * Renforcement de la sécurité de EnhancelyCompare.
     - Correction de plusieurs failles de sécurité. Gravité : 2 hautes, 4 moyennes et 3 petites.
+
+**17/12/2026**
+* Ajout de la fonction `noCors` pour gérer les problèmes de CORS.
+* Ajout de `'goopics.net'` au tableau `NOCORS_HOSTS`.
