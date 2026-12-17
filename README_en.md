@@ -720,3 +720,7 @@ Example:
 **16/12/2026**
 * Add rel attributes to anchor tags for security.
     - Updated anchor tags to include rel='noopener noreferrer' for security.
+
+**16/12/2026**
+* Security hardening of EnhancelyCompare.
+    - Fixed several security vulnerabilities. Severity: 2 high, 4 medium, and 3 low.
