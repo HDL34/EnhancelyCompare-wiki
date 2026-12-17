@@ -722,3 +722,7 @@ Exemple:
 **16/12/2026**
 * Ajout des attributs `rel` aux balises d'ancrage pour la sécurité.
     - Mise à jour des balises d'ancrage pour inclure `rel='noopener noreferrer'` à des fins de sécurité.
+
+**16/12/2026**
+* Renforcement de la sécurité de EnhancelyCompare.
+    - Correction de plusieurs failles de sécurité. Gravité : 2 hautes, 4 moyennes et 3 petites.
