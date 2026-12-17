@@ -724,3 +724,7 @@ Esempio:
 **16/12/2026**
 * Aggiunti gli attributi `rel` ai tag di ancoraggio per motivi di sicurezza.
     - Aggiornati i tag di ancoraggio per includere `rel='noopener noreferrer'` per motivi di sicurezza.
+
+**16/12/2026**
+* Rafforzamento della sicurezza di EnhancelyCompare.
+    - Risolte diverse vulnerabilità di sicurezza. Gravità: 2 alte, 4 medie e 3 basse.
