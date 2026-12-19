@@ -740,3 +740,4 @@ Beispiel:
 **19/12/2026**
 * Überarbeitung der Aktualisierungen des Verlaufs und der Local-Storage-Logik.
     - Verwaltung des Verlaufs und Local-Storage-Verarbeitung für Bild-URLs aktualisiert.
+* Reihenfolge der Fallback-Werte für das Erstellungsdatum korrigiert.
