@@ -732,3 +732,4 @@ Example:
 **19/12/2026**
 * Refactor history updates and local storage logic.
     - Updated history management and local storage handling for image URLs.
+* Fix order of fallback values for created date.
