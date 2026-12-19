@@ -728,3 +728,7 @@ Example:
 **17/12/2026**
 * Add `noCors` function to handle CORS issues.
 * Add `'goopics.net'` to the `NOCORS_HOSTS` array.
+
+**19/12/2026**
+* Refactor history updates and local storage logic.
+    - Updated history management and local storage handling for image URLs.
