@@ -730,3 +730,4 @@ Ejemplo:
 **19/12/2026**
 * Refactorización de las actualizaciones del historial y de la lógica del almacenamiento local.
     - Se actualizó la gestión del historial y el manejo del almacenamiento local para las URL de imágenes.
+* Corregido el orden de los valores de respaldo para la fecha de creación.
