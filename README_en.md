@@ -733,3 +733,7 @@ Example:
 * Refactor history updates and local storage logic.
     - Updated history management and local storage handling for image URLs.
 * Fix order of fallback values for created date.
+
+**20/12/2026**
+* Implement file size formatting and upload metadata handling.
+    - Added functions to format file sizes and handle upload metadata.
