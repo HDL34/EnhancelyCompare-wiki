@@ -735,3 +735,7 @@ Exemple:
 * Refactorisation des mises à jour de l'historique et de la logique du stockage local.
     - Mise à jour de la gestion de l'historique et du traitement du stockage local pour les URL d'images.
 * Correction de l'ordre des valeurs de repli pour la date de création.
+
+**20/12/2026**
+* Implémentation du formatage de la taille des fichiers et de la gestion des métadonnées de téléversement.
+    - Ajout de fonctions pour formater la taille des fichiers et gérer les métadonnées de téléversement.
