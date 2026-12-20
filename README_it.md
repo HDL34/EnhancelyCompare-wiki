@@ -737,3 +737,7 @@ Esempio:
 * Refactoring degli aggiornamenti della cronologia e della logica del local storage.
     - Aggiornata la gestione della cronologia e del local storage per gli URL delle immagini.
 * Corretto l'ordine dei valori di fallback per la data di creazione.
+
+**20/12/2026**
+* Implementata la formattazione delle dimensioni dei file e la gestione dei metadati di caricamento.
+    - Aggiunte funzioni per formattare le dimensioni dei file e gestire i metadati di caricamento.
