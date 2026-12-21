@@ -741,3 +741,7 @@ Esempio:
 **20/12/2026**
 * Implementata la formattazione delle dimensioni dei file e la gestione dei metadati di caricamento.
     - Aggiunte funzioni per formattare le dimensioni dei file e gestire i metadati di caricamento.
+
+**21/12/2026**
+* Migliorato il recupero della dimensione dei file e il processo di commit.
+    - Refactoring della logica di `getFileSize` e di commit per una migliore gestione delle dimensioni dei file e dei dati EXIF.
