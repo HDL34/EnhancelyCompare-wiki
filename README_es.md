@@ -735,3 +735,7 @@ Ejemplo:
 **20/12/2026**
 * Implementación del formato del tamaño de archivo y gestión de metadatos de subida.
     - Se añadieron funciones para formatear los tamaños de archivo y gestionar los metadatos de subida.
+
+**21/12/2026**
+* Mejora de la obtención del tamaño de archivo y del proceso de confirmación.
+    - Refactorización de la lógica de `getFileSize` y de confirmación para un mejor manejo de los tamaños de archivo y los datos EXIF.
