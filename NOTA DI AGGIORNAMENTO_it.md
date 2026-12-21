@@ -508,7 +508,7 @@ Esempio:
 * Semplificare i calcoli di getFactorH in index.html.
     - Rifactorizzare getFactorH serve a semplificare i calcoli e rimuovere controlli di orientamento non necessari.
 
-**08/09206**
+**08/09/2026**
 * Migliora l'importazione modale con il pulsante di chiudi e toggle.
     - Stili aggiunti per la chiusura modale dei pulsanti e la funzione di interruzione.
 
@@ -526,7 +526,7 @@ Esempio:
 * Impedisce alla barra laterale di ritrarsi quando la finestra modale è attiva.
     - Aggiunto un controllo per impedire alla barra laterale di ritrarsi quando la finestra modale è aperta.
 
-**13 settembre 2026**
+**13/9/2026**
 * Implementare la funzionalità di trascinamento (drag-and-drop) per gli elementi della cronologia.
     - Aggiungere la funzionalità di trascinamento (drag-and-drop) per gli elementi della cronologia, con indicatori visivi.
 <img width="352" height="916" alt="sidebar-it" src="https://github.com/user-attachments/assets/d73b8451-4ad9-4393-ac94-c21a92e24994" />
