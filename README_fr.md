@@ -739,3 +739,7 @@ Exemple:
 **20/12/2026**
 * Implémentation du formatage de la taille des fichiers et de la gestion des métadonnées de téléversement.
     - Ajout de fonctions pour formater la taille des fichiers et gérer les métadonnées de téléversement.
+
+**21/12/2026**
+* Amélioration de la récupération de la taille des fichiers et du processus de validation.
+    - Refactorisation de la logique de `getFileSize` et de validation pour une meilleure gestion de la taille des fichiers et des données EXIF.
