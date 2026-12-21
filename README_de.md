@@ -742,6 +742,10 @@ Beispiel:
     - Verwaltung des Verlaufs und Local-Storage-Verarbeitung für Bild-URLs aktualisiert.
 * Reihenfolge der Fallback-Werte für das Erstellungsdatum korrigiert.
 
-**20.12.2026**
+**20/12/2026**
 * Formatierung von Dateigrößen und Verarbeitung von Upload-Metadaten implementiert.
     - Funktionen zur Formatierung von Dateigrößen und zur Verarbeitung von Upload-Metadaten hinzugefügt.
+
+**21/12/2026**
+* Abruf der Dateigröße und Commit-Prozess verbessert.
+    - Logik von `getFileSize` und Commit für eine bessere Verarbeitung von Dateigrößen und EXIF-Daten überarbeitet.
