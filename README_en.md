@@ -737,3 +737,7 @@ Example:
 **20/12/2026**
 * Implement file size formatting and upload metadata handling.
     - Added functions to format file sizes and handle upload metadata.
+
+**21/12/2026**
+* Enhance file size retrieval and commit process.
+    - Refactor `getFileSize` and commit logic for better handling of file sizes and EXIF data.
