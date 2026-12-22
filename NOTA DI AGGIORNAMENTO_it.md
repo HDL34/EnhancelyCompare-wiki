@@ -745,3 +745,6 @@ Esempio:
 **21/12/2026**
 * Migliorato il recupero della dimensione dei file e il processo di commit.
     - Refactoring della logica di `getFileSize` e di commit per una migliore gestione delle dimensioni dei file e dei dati EXIF.
+
+**22/12/2026**
+* Aggiornato l'utilizzo delle variabili per la funzione `fillHistoryCard`.
