@@ -749,3 +749,6 @@ Beispiel:
 **21/12/2026**
 * Abruf der Dateigröße und Commit-Prozess verbessert.
     - Logik von `getFileSize` und Commit für eine bessere Verarbeitung von Dateigrößen und EXIF-Daten überarbeitet.
+
+**22/12/2026**
+* Variablenverwendung für die Funktion `fillHistoryCard` aktualisiert.
