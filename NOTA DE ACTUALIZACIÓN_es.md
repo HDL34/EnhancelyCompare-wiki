@@ -739,3 +739,6 @@ Ejemplo:
 **21/12/2026**
 * Mejora de la obtención del tamaño de archivo y del proceso de confirmación.
     - Refactorización de la lógica de `getFileSize` y de confirmación para un mejor manejo de los tamaños de archivo y los datos EXIF.
+
+**22/12/2026**
+* Actualización del uso de variables para la función `fillHistoryCard`.
