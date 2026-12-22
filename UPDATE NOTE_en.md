@@ -741,3 +741,6 @@ Example:
 **21/12/2026**
 * Enhance file size retrieval and commit process.
     - Refactor `getFileSize` and commit logic for better handling of file sizes and EXIF data.
+
+**22/12/2026**
+* Update variable usage for `fillHistoryCard` function.
