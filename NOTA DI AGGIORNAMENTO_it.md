@@ -748,3 +748,6 @@ Esempio:
 
 **22/12/2026**
 * Aggiornato l'utilizzo delle variabili per la funzione `fillHistoryCard`.
+
+**23/12/2026**
+* Aggiunti ulteriori host all'array `DIRECT_SIZE_HOSTS`.
