@@ -749,3 +749,7 @@ Exemple:
 
 **23/12/2026**
 * Ajout d'hébergeurs supplémentaires au tableau `DIRECT_SIZE_HOSTS`.
+
+**30/12/2026**
+* Amélioration de la gestion des groupes et de l'interface de la barre latérale.
+    - Ajout de styles pour les lignes de groupe et les boutons de la barre latérale, et implémentation des fonctionnalités de gestion des groupes.
