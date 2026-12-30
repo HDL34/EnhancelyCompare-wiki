@@ -745,3 +745,7 @@ Ejemplo:
 
 **23/12/2026**
 * Se añadieron hosts adicionales al array `DIRECT_SIZE_HOSTS`.
+
+**30/12/2026**
+* Mejora de la gestión de grupos y de la interfaz de la barra lateral.
+    - Se añadieron estilos para las filas de grupos y los botones de la barra lateral, y se implementaron funcionalidades de gestión de grupos.
