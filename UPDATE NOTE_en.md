@@ -747,3 +747,7 @@ Example:
 
 **23/12/2026**
 * Add additional hosts to `DIRECT_SIZE_HOSTS` array.
+
+**30/12/2026**
+* Enhance group management and sidebar UI.
+    - Added styles for group rows and sidebar buttons, and implemented group management functionalities.
