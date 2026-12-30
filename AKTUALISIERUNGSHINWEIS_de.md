@@ -755,3 +755,7 @@ Beispiel:
 
 **23/12/2026**
 * Weitere Hosts zum Array `DIRECT_SIZE_HOSTS` hinzugefügt.
+
+**30/12/2026**
+* Gruppenverwaltung und Benutzeroberfläche der Seitenleiste verbessert.
+    - Stile für Gruppenzeilen und Schaltflächen der Seitenleiste hinzugefügt sowie Funktionen zur Gruppenverwaltung implementiert.
