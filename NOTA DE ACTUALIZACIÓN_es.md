@@ -749,3 +749,8 @@ Ejemplo:
 **30/12/2026**
 * Mejora de la gestión de grupos y de la interfaz de la barra lateral.
     - Se añadieron estilos para las filas de grupos y los botones de la barra lateral, y se implementaron funcionalidades de gestión de grupos.
+
+**31/12/2026**
+* Mejora de la gestión de elementos del historial con `pinnedAt` y optimización de la exportación dentro de los grupos.
+    - Se actualizó la lógica de gestión del historial para incluir la propiedad `pinnedAt` en los elementos, ajustando el ordenamiento y el comportamiento de selección para los elementos fijados.
+    - Se añadió la opción para exportar grupos que solo tienen unos pocos elementos seleccionados.
