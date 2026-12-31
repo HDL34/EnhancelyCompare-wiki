@@ -751,3 +751,8 @@ Example:
 **30/12/2026**
 * Enhance group management and sidebar UI.
     - Added styles for group rows and sidebar buttons, and implemented group management functionalities.
+
+**31/12/2026**
+* Enhance history item management with `pinnedAt` and improvement of exporting within groups.
+    - Updated the history management logic to include the `pinnedAt` property for items, adjusting sorting and selection behavior for pinned items.
+    - Added the option to export groups that have only a few selected items.
