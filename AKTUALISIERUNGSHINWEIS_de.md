@@ -759,3 +759,8 @@ Beispiel:
 **30/12/2026**
 * Gruppenverwaltung und Benutzeroberfläche der Seitenleiste verbessert.
     - Stile für Gruppenzeilen und Schaltflächen der Seitenleiste hinzugefügt sowie Funktionen zur Gruppenverwaltung implementiert.
+
+**31/12/2026**
+* Verwaltung von Verlaufseinträgen mit `pinnedAt` verbessert und den Export innerhalb von Gruppen optimiert.
+    - Logik der Verlaufsverwaltung aktualisiert, um die Eigenschaft `pinnedAt` für Einträge einzubeziehen, sowie Sortierung und Auswahlverhalten für angeheftete Einträge angepasst.
+    - Option hinzugefügt, um Gruppen zu exportieren, die nur wenige ausgewählte Elemente enthalten.
