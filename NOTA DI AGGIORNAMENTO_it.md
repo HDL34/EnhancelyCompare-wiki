@@ -755,3 +755,8 @@ Esempio:
 **30/12/2026**
 * Migliorata la gestione dei gruppi e l'interfaccia della barra laterale.
     - Aggiunti stili per le righe dei gruppi e i pulsanti della barra laterale, e implementate le funzionalità di gestione dei gruppi.
+
+**31/12/2026**
+* Migliorata la gestione degli elementi della cronologia con `pinnedAt` e perfezionata l'esportazione all'interno dei gruppi.
+    - Aggiornata la logica di gestione della cronologia per includere la proprietà `pinnedAt` sugli elementi, adattando ordinamento e comportamento di selezione per gli elementi bloccati in alto.
+    - Aggiunta l'opzione per esportare gruppi che contengono solo pochi elementi selezionati.
