@@ -756,3 +756,7 @@ Example:
 * Enhance history item management with `pinnedAt` and improvement of exporting within groups.
     - Updated the history management logic to include the `pinnedAt` property for items, adjusting sorting and selection behavior for pinned items.
     - Added the option to export groups that have only a few selected items.
+
+**02/01/2027**
+* Change input fields to textareas for group input.
+    - Increase in the character limit from 100 to 300.
