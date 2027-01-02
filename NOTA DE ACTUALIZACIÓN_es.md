@@ -754,3 +754,7 @@ Ejemplo:
 * Mejora de la gestión de elementos del historial con `pinnedAt` y optimización de la exportación dentro de los grupos.
     - Se actualizó la lógica de gestión del historial para incluir la propiedad `pinnedAt` en los elementos, ajustando el ordenamiento y el comportamiento de selección para los elementos fijados.
     - Se añadió la opción para exportar grupos que solo tienen unos pocos elementos seleccionados.
+
+**02/01/2027**
+* Cambio de campos de entrada a áreas de texto (`textarea`) para la entrada de grupos.
+    - Aumento del límite de caracteres de 100 a 300.
