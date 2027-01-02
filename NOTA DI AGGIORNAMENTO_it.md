@@ -760,3 +760,7 @@ Esempio:
 * Migliorata la gestione degli elementi della cronologia con `pinnedAt` e perfezionata l'esportazione all'interno dei gruppi.
     - Aggiornata la logica di gestione della cronologia per includere la proprietà `pinnedAt` sugli elementi, adattando ordinamento e comportamento di selezione per gli elementi bloccati in alto.
     - Aggiunta l'opzione per esportare gruppi che contengono solo pochi elementi selezionati.
+
+**02/01/2027**
+* Sostituiti i campi di input con aree di testo (`textarea`) per l'inserimento dei gruppi.
+    - Aumento del limite di caratteri da 100 a 300.
