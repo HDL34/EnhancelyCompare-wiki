@@ -764,3 +764,7 @@ Beispiel:
 * Verwaltung von Verlaufseinträgen mit `pinnedAt` verbessert und den Export innerhalb von Gruppen optimiert.
     - Logik der Verlaufsverwaltung aktualisiert, um die Eigenschaft `pinnedAt` für Einträge einzubeziehen, sowie Sortierung und Auswahlverhalten für angeheftete Einträge angepasst.
     - Option hinzugefügt, um Gruppen zu exportieren, die nur wenige ausgewählte Elemente enthalten.
+
+**02/01/2027**
+* Eingabefelder für die Gruppeneingabe in Textbereiche (`textarea`) geändert.
+    - Erhöhung des Zeichenlimits von 100 auf 300.
